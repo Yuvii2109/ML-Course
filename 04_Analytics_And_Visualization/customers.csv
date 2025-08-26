@@ -1,0 +1,16 @@
+customer_id,first_name,last_name,email,join_date,country,segment
+C1000,Aarav,Sharma,aarav.sharma@example.com,2023-08-02,Netherlands,Home Office
+C1001,Maya,Verma,maya.verma@example.com,2020-08-16,Germany,Corporate
+C1002,Liam,Smith,liam.smith@example.com,2020-02-21,India,Consumer
+C1003,Olivia,Johnson,olivia.johnson@example.com,2024-02-27,India,Corporate
+C1004,Noah,Patel,noah.patel@example.com,2021-07-17,India,Home Office
+C1005,Emma,Khan,emma.khan@example.com,2021-05-16,USA,Corporate
+C1006,Arjun,Gupta,arjun.gupta@example.com,2021-04-02,USA,Consumer
+C1007,Sofia,Brown,sofia.brown@example.com,2020-10-12,Netherlands,Consumer
+C1008,Lucas,Singh,lucas.singh@example.com,2024-02-17,Netherlands,Home Office
+C1009,Maya2,Lee,maya2.lee@example.com,2020-07-28,India,Corporate
+C1010,Ethan,Garcia,ethan.garcia@example.com,2023-10-17,Netherlands,Corporate
+C1011,Hannah,Martinez,hannah.martinez@example.com,2024-02-25,USA,Corporate
+C1012,Rohan,Kumar,rohan.kumar@example.com,2025-01-01,Canada,Consumer
+C1013,Zara,Ali,zara.ali@example.com,2023-01-21,Canada,Consumer
+C1014,Mila,Das,mila.das@example.com,2020-06-27,Canada,Corporate

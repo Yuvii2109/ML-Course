@@ -1,0 +1,201 @@
+transaction_id,customer_id,transaction_date,product,quantity,amount,payment_method,status
+T200000,C1006,2025-04-29,Bluetooth Speaker,2,491.01,Credit Card,Failed
+T200001,C1003,2025-02-10,Bluetooth Speaker,4,420.27,Credit Card,Pending
+T200002,C1012,2024-08-18,Coffee Mug,4,430.9,Credit Card,Failed
+T200003,C1014,2024-06-19,Monitor 24in,4,128.87,Credit Card,Failed
+T200004,C1010,2025-06-24,Notebook,2,24.22,Debit Card,Failed
+T200005,C1007,2024-02-05,Monitor 24in,4,155.12,NetBanking,Refunded
+T200006,C1012,2025-06-08,Notebook,4,270.86,UPI,Refunded
+T200007,C1004,2024-06-08,Monitor 24in,4,166.69,UPI,Completed
+T200008,C1006,2024-08-30,Keyboard,1,414.8,UPI,Completed
+T200009,C1009,2024-03-26,USB-C Cable,4,139.41,UPI,Pending
+T200010,C1002,2025-07-31,USB-C Cable,2,482.8,Debit Card,Refunded
+T200011,C1006,2025-07-10,Backpack,4,231.35,PayPal,Pending
+T200012,C1010,2025-07-27,Webcam,4,421.8,NetBanking,Completed
+T200013,C1010,2024-01-28,USB-C Cable,2,101.22,Credit Card,Pending
+T200014,C1007,2025-07-09,USB-C Cable,4,208.62,PayPal,Completed
+T200015,C1004,2024-12-05,Office Chair,2,351.26,UPI,Refunded
+T200016,C1003,2024-11-26,Office Chair,4,73.48,PayPal,Failed
+T200017,C1007,2025-05-20,Backpack,2,70.71,NetBanking,Refunded
+T200018,C1007,2024-12-13,Webcam,4,484.92,Credit Card,Pending
+T200019,C1002,2025-04-17,Coffee Mug,4,358.72,Credit Card,Pending
+T200020,C1005,2024-08-18,Office Chair,1,25.33,NetBanking,Refunded
+T200021,C1004,2024-07-08,Coffee Mug,1,202.42,NetBanking,Refunded
+T200022,C1001,2024-08-12,Wireless Mouse,4,219.59,UPI,Completed
+T200023,C1007,2025-01-19,Office Chair,4,373.3,Credit Card,Pending
+T200024,C1011,2025-01-11,Keyboard,3,129.18,PayPal,Pending
+T200025,C1013,2024-10-09,Webcam,2,96.25,Debit Card,Refunded
+T200026,C1005,2024-09-15,Backpack,3,45.03,Debit Card,Failed
+T200027,C1001,2024-12-24,Wireless Mouse,1,217.02,NetBanking,Pending
+T200028,C1011,2025-03-31,Webcam,1,345.81,UPI,Failed
+T200029,C1004,2025-02-14,Keyboard,1,33.81,Debit Card,Refunded
+T200030,C1000,2024-11-13,Webcam,1,458.03,Credit Card,Refunded
+T200031,C1011,2024-08-12,Keyboard,4,223.96,NetBanking,Completed
+T200032,C1009,2024-08-21,Keyboard,1,123.69,PayPal,Pending
+T200033,C1005,2025-01-08,Coffee Mug,4,51.47,NetBanking,Failed
+T200034,C1012,2025-04-16,Monitor 24in,4,95.52,PayPal,Completed
+T200035,C1011,2024-08-20,Wireless Mouse,1,467.63,NetBanking,Pending
+T200036,C1008,2024-04-22,Webcam,1,320.94,NetBanking,Completed
+T200037,C1000,2025-05-11,Notebook,2,260.76,NetBanking,Refunded
+T200038,C1010,2025-03-17,Wireless Mouse,3,330.27,PayPal,Pending
+T200039,C1010,2025-07-17,Monitor 24in,1,220.66,PayPal,Completed
+T200040,C1014,2024-09-24,Wireless Mouse,2,366.37,NetBanking,Completed
+T200041,C1009,2025-05-24,USB-C Cable,2,28.62,Debit Card,Failed
+T200042,C1011,2025-01-20,Notebook,3,285.19,UPI,Completed
+T200043,C1011,2025-01-21,Monitor 24in,4,83.53,UPI,Pending
+T200044,C1014,2024-04-22,Coffee Mug,1,64.48,UPI,Pending
+T200045,C1013,2024-03-21,Webcam,3,174.23,PayPal,Failed
+T200046,C1013,2024-04-22,Bluetooth Speaker,1,50.44,PayPal,Pending
+T200047,C1014,2024-01-02,Monitor 24in,2,51.61,Debit Card,Refunded
+T200048,C1013,2024-08-07,Backpack,2,159.15,UPI,Pending
+T200049,C1002,2025-07-19,Webcam,4,489.86,UPI,Pending
+T200050,C1011,2024-08-12,Monitor 24in,2,91.79,NetBanking,Completed
+T200051,C1006,2025-01-19,USB-C Cable,2,13.49,PayPal,Completed
+T200052,C1003,2025-02-06,Bluetooth Speaker,3,382.87,UPI,Pending
+T200053,C1008,2024-05-09,USB-C Cable,1,404.42,Debit Card,Failed
+T200054,C1002,2024-02-22,Bluetooth Speaker,1,176.42,Debit Card,Completed
+T200055,C1004,2025-02-19,Backpack,3,235.01,UPI,Failed
+T200056,C1002,2024-09-03,Webcam,4,326.64,PayPal,Pending
+T200057,C1006,2025-03-14,Coffee Mug,1,28.79,Debit Card,Pending
+T200058,C1004,2024-07-21,USB-C Cable,2,474.83,NetBanking,Refunded
+T200059,C1008,2024-07-02,USB-C Cable,1,443.91,Debit Card,Completed
+T200060,C1006,2024-05-02,Keyboard,2,134.14,Credit Card,Pending
+T200061,C1001,2025-02-04,Bluetooth Speaker,4,12.58,Credit Card,Refunded
+T200062,C1003,2024-10-20,Office Chair,3,467.05,PayPal,Completed
+T200063,C1008,2024-10-06,Webcam,1,253.01,UPI,Pending
+T200064,C1011,2024-07-16,Bluetooth Speaker,3,271.99,PayPal,Pending
+T200065,C1013,2025-05-25,Keyboard,1,343.56,PayPal,Completed
+T200066,C1001,2024-05-23,Wireless Mouse,2,309.85,PayPal,Completed
+T200067,C1009,2024-07-19,Bluetooth Speaker,3,472.23,PayPal,Completed
+T200068,C1008,2024-05-03,Coffee Mug,1,472.4,NetBanking,Pending
+T200069,C1009,2024-07-05,Webcam,2,434.26,NetBanking,Pending
+T200070,C1004,2024-11-21,Keyboard,3,320.02,Debit Card,Refunded
+T200071,C1001,2025-04-08,Wireless Mouse,3,401.47,Credit Card,Failed
+T200072,C1003,2024-12-14,Notebook,1,340.2,PayPal,Completed
+T200073,C1011,2025-02-06,Keyboard,1,288.82,Debit Card,Pending
+T200074,C1014,2024-12-11,Notebook,1,68.61,Credit Card,Pending
+T200075,C1011,2025-05-25,Webcam,2,406.55,UPI,Completed
+T200076,C1006,2024-05-26,USB-C Cable,1,411.22,NetBanking,Failed
+T200077,C1011,2024-05-27,Keyboard,3,314.84,Credit Card,Completed
+T200078,C1012,2025-05-03,Backpack,3,411.11,UPI,Failed
+T200079,C1007,2025-07-04,Notebook,1,327.48,Credit Card,Pending
+T200080,C1014,2024-12-03,Coffee Mug,1,107.31,NetBanking,Failed
+T200081,C1002,2025-04-17,Backpack,4,140.61,NetBanking,Refunded
+T200082,C1013,2024-05-30,Monitor 24in,3,111.22,Debit Card,Pending
+T200083,C1000,2025-02-18,Monitor 24in,2,191.74,PayPal,Refunded
+T200084,C1003,2024-10-24,Wireless Mouse,4,24.29,Credit Card,Completed
+T200085,C1001,2024-09-19,USB-C Cable,1,311.04,Credit Card,Completed
+T200086,C1007,2024-05-23,Webcam,1,171.59,UPI,Completed
+T200087,C1003,2024-12-11,Keyboard,3,329.58,NetBanking,Failed
+T200088,C1001,2025-07-25,Office Chair,1,195.77,Credit Card,Pending
+T200089,C1013,2024-01-02,Coffee Mug,2,342.4,NetBanking,Completed
+T200090,C1005,2024-10-30,Notebook,3,173.61,Credit Card,Completed
+T200091,C1005,2024-09-10,Webcam,1,134.04,Debit Card,Pending
+T200092,C1009,2025-03-28,Backpack,3,250.54,PayPal,Completed
+T200093,C1003,2024-02-06,Monitor 24in,1,347.98,Credit Card,Refunded
+T200094,C1005,2024-06-08,Coffee Mug,1,177.43,NetBanking,Pending
+T200095,C1012,2024-01-09,Office Chair,1,468.64,Debit Card,Pending
+T200096,C1014,2024-08-20,Keyboard,2,24.4,Credit Card,Pending
+T200097,C1001,2024-04-08,Wireless Mouse,2,211.88,UPI,Refunded
+T200098,C1009,2024-07-26,Office Chair,3,483.95,PayPal,Pending
+T200099,C1011,2024-05-10,Coffee Mug,1,276.25,Credit Card,Refunded
+T200100,C1001,2025-02-07,Office Chair,1,214.62,Debit Card,Pending
+T200101,C1009,2024-05-31,Coffee Mug,2,286.42,UPI,Failed
+T200102,C1013,2024-02-23,Coffee Mug,1,290.08,Debit Card,Completed
+T200103,C1003,2024-04-29,Bluetooth Speaker,2,367.17,Debit Card,Failed
+T200104,C1013,2025-08-09,Notebook,1,68.21,UPI,Completed
+T200105,C1014,2025-02-23,Monitor 24in,3,128.76,Debit Card,Refunded
+T200106,C1014,2025-02-25,Bluetooth Speaker,1,292.37,UPI,Failed
+T200107,C1007,2024-04-13,Keyboard,1,434.22,Credit Card,Pending
+T200108,C1013,2024-09-10,Bluetooth Speaker,4,283.12,UPI,Completed
+T200109,C1006,2024-08-14,USB-C Cable,2,123.11,UPI,Completed
+T200110,C1011,2024-04-21,USB-C Cable,1,341.52,PayPal,Failed
+T200111,C1008,2025-05-24,Monitor 24in,1,371.25,UPI,Refunded
+T200112,C1013,2025-04-17,Office Chair,4,122.93,UPI,Failed
+T200113,C1007,2024-04-08,Notebook,4,191.98,Credit Card,Refunded
+T200114,C1004,2024-06-01,Monitor 24in,2,269.49,PayPal,Refunded
+T200115,C1012,2024-12-03,Coffee Mug,4,250.8,NetBanking,Completed
+T200116,C1001,2024-06-11,Backpack,3,197.86,Credit Card,Failed
+T200117,C1014,2024-06-09,Notebook,4,152.33,Credit Card,Failed
+T200118,C1004,2025-08-02,Notebook,3,54.49,NetBanking,Refunded
+T200119,C1007,2025-02-01,Coffee Mug,2,31.48,UPI,Failed
+T200120,C1009,2024-10-03,Coffee Mug,2,479.48,Debit Card,Pending
+T200121,C1008,2025-05-18,Wireless Mouse,2,424.34,PayPal,Pending
+T200122,C1011,2025-01-26,Monitor 24in,2,180.68,Debit Card,Failed
+T200123,C1011,2024-05-14,Coffee Mug,2,478.62,NetBanking,Failed
+T200124,C1011,2024-07-13,USB-C Cable,3,340.0,Credit Card,Refunded
+T200125,C1012,2025-02-04,Keyboard,3,243.85,Credit Card,Pending
+T200126,C1008,2024-02-02,Backpack,2,249.05,PayPal,Pending
+T200127,C1012,2025-04-04,Monitor 24in,4,46.23,Credit Card,Completed
+T200128,C1014,2025-04-14,Webcam,1,50.39,Credit Card,Refunded
+T200129,C1012,2025-01-09,USB-C Cable,2,303.21,PayPal,Completed
+T200130,C1000,2024-01-22,Office Chair,4,279.08,PayPal,Pending
+T200131,C1008,2024-02-07,Coffee Mug,1,110.3,NetBanking,Refunded
+T200132,C1006,2024-08-17,Webcam,2,473.37,Credit Card,Failed
+T200133,C1008,2024-12-30,Coffee Mug,2,391.74,Credit Card,Refunded
+T200134,C1007,2025-07-16,Notebook,3,61.16,NetBanking,Failed
+T200135,C1000,2025-03-13,USB-C Cable,1,465.81,UPI,Failed
+T200136,C1011,2024-10-09,Notebook,1,487.25,UPI,Refunded
+T200137,C1007,2024-01-27,Wireless Mouse,4,497.99,UPI,Failed
+T200138,C1007,2024-08-13,Notebook,3,32.66,NetBanking,Completed
+T200139,C1014,2024-10-03,Wireless Mouse,3,369.83,Credit Card,Pending
+T200140,C1010,2024-10-10,Wireless Mouse,3,275.23,NetBanking,Failed
+T200141,C1002,2025-04-25,Webcam,3,354.39,NetBanking,Completed
+T200142,C1000,2025-03-28,Coffee Mug,1,484.48,UPI,Failed
+T200143,C1007,2025-05-30,Office Chair,1,345.57,Debit Card,Pending
+T200144,C1002,2025-06-30,Notebook,2,419.3,Credit Card,Completed
+T200145,C1002,2024-07-10,USB-C Cable,2,434.1,UPI,Pending
+T200146,C1000,2024-02-18,Wireless Mouse,3,420.05,Debit Card,Pending
+T200147,C1010,2025-05-26,Coffee Mug,3,215.92,Debit Card,Completed
+T200148,C1004,2024-01-17,Backpack,3,115.18,PayPal,Completed
+T200149,C1009,2024-06-20,Monitor 24in,2,201.34,Credit Card,Completed
+T200150,C1006,2024-08-07,Webcam,4,446.49,Debit Card,Refunded
+T200151,C1009,2024-06-06,Office Chair,4,77.57,UPI,Completed
+T200152,C1008,2025-04-21,Bluetooth Speaker,2,259.1,PayPal,Completed
+T200153,C1011,2024-02-15,Webcam,2,120.45,Credit Card,Completed
+T200154,C1006,2025-01-07,Backpack,2,292.75,NetBanking,Completed
+T200155,C1008,2025-06-01,Monitor 24in,2,432.25,UPI,Failed
+T200156,C1007,2024-04-08,Backpack,2,440.78,Debit Card,Refunded
+T200157,C1011,2024-02-06,Notebook,2,122.16,Debit Card,Pending
+T200158,C1001,2024-10-06,Wireless Mouse,3,454.31,UPI,Completed
+T200159,C1000,2024-12-14,Office Chair,3,297.98,Debit Card,Failed
+T200160,C1006,2025-05-11,Keyboard,3,178.36,PayPal,Failed
+T200161,C1006,2024-10-28,Wireless Mouse,3,355.55,Credit Card,Failed
+T200162,C1013,2024-06-29,Keyboard,2,243.43,PayPal,Pending
+T200163,C1007,2024-04-08,Monitor 24in,4,192.1,Debit Card,Completed
+T200164,C1004,2024-04-25,Coffee Mug,1,354.02,NetBanking,Refunded
+T200165,C1002,2024-07-09,Bluetooth Speaker,2,128.12,Credit Card,Refunded
+T200166,C1011,2024-09-09,USB-C Cable,1,168.48,Credit Card,Failed
+T200167,C1007,2024-06-09,Wireless Mouse,4,220.05,UPI,Pending
+T200168,C1005,2024-09-12,Office Chair,3,130.57,UPI,Pending
+T200169,C1010,2024-11-18,Backpack,4,205.58,NetBanking,Pending
+T200170,C1002,2024-05-07,Office Chair,2,287.88,Credit Card,Refunded
+T200171,C1000,2024-01-18,Monitor 24in,3,371.78,NetBanking,Failed
+T200172,C1002,2025-07-19,Keyboard,2,384.76,UPI,Completed
+T200173,C1004,2025-07-23,Backpack,3,412.28,UPI,Refunded
+T200174,C1014,2024-11-18,USB-C Cable,1,373.38,Credit Card,Failed
+T200175,C1013,2024-10-14,USB-C Cable,1,342.11,PayPal,Failed
+T200176,C1002,2024-06-03,Wireless Mouse,1,122.57,Debit Card,Completed
+T200177,C1000,2025-05-04,Monitor 24in,4,203.11,UPI,Completed
+T200178,C1004,2025-01-20,Coffee Mug,2,241.47,UPI,Completed
+T200179,C1009,2024-04-13,Monitor 24in,4,46.03,PayPal,Pending
+T200180,C1006,2025-01-27,Keyboard,1,266.54,PayPal,Completed
+T200181,C1014,2024-09-02,Office Chair,2,220.99,NetBanking,Failed
+T200182,C1013,2024-06-24,USB-C Cable,1,402.04,NetBanking,Completed
+T200183,C1006,2024-02-08,Office Chair,4,489.06,Debit Card,Failed
+T200184,C1010,2025-04-21,Office Chair,4,280.22,Debit Card,Refunded
+T200185,C1008,2025-06-21,Office Chair,4,164.73,Credit Card,Pending
+T200186,C1014,2025-02-11,USB-C Cable,1,26.48,NetBanking,Refunded
+T200187,C1014,2025-06-08,Webcam,2,462.7,UPI,Refunded
+T200188,C1009,2025-05-20,Notebook,2,459.96,NetBanking,Failed
+T200189,C1009,2024-02-05,Keyboard,1,130.23,UPI,Refunded
+T200190,C1011,2024-01-20,Webcam,2,349.23,PayPal,Failed
+T200191,C1012,2024-11-16,Keyboard,1,42.34,NetBanking,Completed
+T200192,C1002,2025-05-26,Backpack,2,87.28,PayPal,Completed
+T200193,C1014,2025-02-03,Monitor 24in,3,112.32,Debit Card,Failed
+T200194,C1006,2025-04-15,Monitor 24in,3,150.77,Debit Card,Completed
+T200195,C1000,2024-05-22,Bluetooth Speaker,4,497.94,Credit Card,Pending
+T200196,C1003,2024-04-01,Monitor 24in,3,349.98,NetBanking,Refunded
+T200197,C1012,2024-12-19,USB-C Cable,3,195.18,PayPal,Pending
+T200198,C1003,2024-02-20,Coffee Mug,3,369.86,UPI,Refunded
+T200199,C1013,2025-07-28,Wireless Mouse,1,458.05,Debit Card,Completed

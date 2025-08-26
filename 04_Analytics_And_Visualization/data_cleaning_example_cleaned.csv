@@ -1,0 +1,18 @@
+id,name,age_clean,signup_date_clean,email,email_valid,country_clean,product_category_clean,review_rating,active_clean,notes
+1.0,Alice,25,2020-01-05,alice@example.com,True,United States,Electronics,5,True,"first purchase, happy customer"
+2.0,Bob,30,2021-03-05,bob@example.com,True,United States,Home & Kitchen,4,False,Referral: friend
+3.0,Charlie,,2021-04-12,charlie_at_example.com,False,United States,Electronics,five,True,"Has coupon
+(used)"
+4.0,Diana,45,2020-01-13,diana@example.com,True,United States,Electronics,5 stars,False,Prefers email contact
+5.0,Eve,,2020-07-05,eve@example,False,India,Fashion,3,True,
+6.0,Frank,,2020-06-30,frank@example.com,True,India,Fashion,,False,"Returned item, damaged"
+7.0,Grace,29,,grace@example.com,True,United Kingdom,Grocery,4.0,True,Repeated customer
+7.0,Grace,29,2020-02-28,grace@example.com,True,United Kingdom,Grocery,4.0,False,Repeated customer
+8.0,Heidi,,2021-12-01,heidi@example.com,True,United Kingdom,Sports,,True,needs follow-up
+9.0,Ivan,120,2022-01-15,ivan@example.com,True,Germany,Sports,2,False,"VIP, high spend"
+10.0,Judy,34,2020-01-15,judy@example.com,True,Germany,Electronics,5,True,
+11.0,Mallory,27,2020-01-05,mallory@example.com,True,India,Home,4,False,Left review: good
+12.0,Oscar,,2020-01-05,oscar@example.com,True,India,Home & Kitchen,3,True,No notes
+13.0,Peggy,22,2020-01-05,peggy@example.com,True,France,Beauty,5,False,Allergic to nuts
+15.0,Trent,,2020-11-11,trent@example.com,True,United States,Automotive,10,,"New signup, verify"
+16.0,Victor,41,,victor@example.com,True,United States,Electronics,5,True,"Long-term customer, excellent"

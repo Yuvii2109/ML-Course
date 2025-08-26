@@ -1,0 +1,20 @@
+id,name,age,signup_date,last_purchase_amount,email,country,product_category,review_rating,active,notes
+1.0,Alice ,25,2020-01-05,$120.50,alice@example.com,US,Electronics,5,yes,"  first purchase, happy customer"
+2.0,Bob,30,05/03/2021,"120,50", bob@example.com,usa,Home & Kitchen,4,no,Referral: friend
+3.0,Charlie,twenty-two,2021.04.12,NA,charlie_at_example.com,U.S.,Electrnics,five,Y,"Has coupon
+(used)"
+4.0,Diana,45,13-01-2020,0,diana@example.com,United States,Electronics,5 stars,N,Prefers email contact
+5.0,Eve,,July 5 2020,$999999.99,eve@example,IN,Fashion,3,1,
+6.0,Frank,-5,2020-06-30,-20,frank@example.com,India,fashion,,0,"Returned item, damaged"
+7.0,Grace,29,30-02-2020,39.99,grace@example.com,UK,Grocery,4.0,True,Repeated customer
+7.0,Grace,29,2020/02/28,39.99 ,grace@example.com,U.K.,Grocery,4.0,False,Repeated customer
+8.0,Heidi,NA,2021-12-01,$0,heidi@example.com,GB,Sports,N/A,TRUE,  needs follow-up 
+9.0,Ivan,120,2022-01-15,1000,ivan@example.com,Germany,Sports,2,false,"VIP, high spend"
+10.0,Judy,34,15 Jan 2020,$45,judy@example.com,DE,Electronics,5,Yes, 
+11.0,Mallory,27,2020/1/5,45.0,mallory@example.com,IN,Home,4,No,Left review: good
+12.0,Oscar,thirty,2020-01-05,€30,oscar@example.com,India ,Home & Kitchen,3,1,No notes
+13.0,Peggy,22,2020-01-05,30.00,peggy@example.com, France,Beauty,5,0,Allergic to nuts
+14.0,Sybil,,,Twenty,sybil@example.com,FR,Beauty,0,,Requested refund
+15.0,Trent,999,2020-11-11,12,trent@example.com,US,Automotive,10,,"New signup, verify"
+16.0,Victor,41,not a date,"1,200,000",victor@example.com,United States,Electronics,5,Y,"Long-term customer, excellent"
+,,,,,, ,,,N,

@@ -1,0 +1,151 @@
+order_id,order_date,customer_id,customer_name,product_id,product_name,category,quantity,unit_price,revenue,discount,net_revenue,city,region,salesperson,payment_type
+5014,2023-06-01,7,George,101,Notebook,Stationery,1,250.0,250.0,0.05,237.5,Bengaluru,South,Aisha,Netbanking
+5098,2023-12-10,5,Ethan,103,Backpack,Bags,1,1200.0,1200.0,0.0,1200.0,Kolkata,East,Aisha,UPI
+5075,2023-10-31,4,Diana,105,Desk Lamp,Electronics,1,899.0,899.0,0.0,899.0,Chennai,South,Sneha,Credit Card
+5016,2023-05-30,9,Ibrahim,103,Backpack,Bags,1,1200.0,1200.0,0.0,1200.0,Mumbai,West,Ankit,Cash
+5131,2023-12-25,1,Alice,102,Pen,Stationery,1,25.0,25.0,0.0,25.0,Pune,West,Rohit,Netbanking
+5056,2023-04-02,4,Diana,104,Water Bottle,Accessories,6,350.0,2100.0,0.0,2100.0,Hyderabad,South,Rohit,UPI
+5141,2023-08-29,9,Ibrahim,101,Notebook,Stationery,1,250.0,250.0,0.0,250.0,Chennai,South,Aisha,Netbanking
+5044,2023-01-21,4,Diana,101,Notebook,Stationery,3,250.0,750.0,0.0,750.0,Delhi,North,Vikram,Cash
+5029,2023-02-18,5,Ethan,101,Notebook,Stationery,6,250.0,1500.0,0.0,1500.0,Kolkata,East,Vikram,Netbanking
+5120,2023-06-21,1,Alice,105,Desk Lamp,Electronics,3,899.0,2697.0,0.0,2697.0,Bengaluru,South,Sneha,Credit Card
+5094,2023-03-06,1,Alice,102,Pen,Stationery,4,25.0,100.0,0.1,90.0,Pune,West,Neha,Cash
+5005,2023-07-08,4,Diana,101,Notebook,Stationery,4,250.0,1000.0,0.0,1000.0,Mumbai,West,Vikram,Netbanking
+5102,2023-05-19,9,Ibrahim,101,Notebook,Stationery,1,250.0,250.0,0.05,237.5,Hyderabad,South,Sneha,Cash
+5051,2023-08-30,2,Bob,104,Water Bottle,Accessories,1,350.0,350.0,0.0,350.0,Mumbai,West,Vikram,Credit Card
+5078,2023-09-09,3,Charlie,103,Backpack,Bags,3,1200.0,3600.0,0.0,3600.0,Mumbai,West,Vikram,Cash
+5042,2023-11-03,2,Bob,103,Backpack,Bags,5,1200.0,6000.0,0.0,6000.0,Mumbai,West,Neha,Cash
+5092,2023-01-15,3,Charlie,106,Mouse,Electronics,1,499.0,499.0,0.0,499.0,Hyderabad,South,Aisha,Netbanking
+5066,2023-09-17,1,Alice,102,Pen,Stationery,1,25.0,25.0,0.05,23.75,Hyderabad,South,Rohit,Credit Card
+5031,2023-06-19,3,Charlie,101,Notebook,Stationery,6,250.0,1500.0,0.05,1425.0,Bengaluru,South,Vikram,Cash
+5035,2023-06-24,9,Ibrahim,105,Desk Lamp,Electronics,4,899.0,3596.0,0.1,3236.4,Chennai,South,Rohit,Cash
+5090,2023-02-10,8,Hannah,101,Notebook,Stationery,5,250.0,1250.0,0.05,1187.5,Bengaluru,South,Neha,Netbanking
+5084,2023-12-04,10,Jaya,106,Mouse,Electronics,1,499.0,499.0,0.05,474.05,Hyderabad,South,Rohit,UPI
+5077,2023-08-03,4,Diana,101,Notebook,Stationery,1,250.0,250.0,0.1,225.0,Bengaluru,South,Aisha,Credit Card
+5040,2023-11-16,1,Alice,101,Notebook,Stationery,3,250.0,750.0,0.05,712.5,Bengaluru,South,Neha,Netbanking
+5125,2023-04-11,8,Hannah,102,Pen,Stationery,1,25.0,25.0,0.1,22.5,Pune,West,Ankit,UPI
+5099,2023-05-09,8,Hannah,103,Backpack,Bags,1,1200.0,1200.0,0.0,1200.0,Pune,West,Vikram,Cash
+5033,2023-09-28,2,Bob,106,Mouse,Electronics,4,499.0,1996.0,0.1,1796.4,Delhi,North,Neha,Credit Card
+5019,2023-12-10,6,Fiona,106,Mouse,Electronics,3,499.0,1497.0,0.05,1422.15,Pune,West,Aisha,UPI
+5073,2023-09-27,3,Charlie,102,Pen,Stationery,2,25.0,50.0,0.0,50.0,Pune,West,Rohit,Netbanking
+5146,2023-08-25,10,Jaya,101,Notebook,Stationery,5,250.0,1250.0,0.0,1250.0,Chennai,South,Ankit,Cash
+5091,2023-06-06,4,Diana,104,Water Bottle,Accessories,1,350.0,350.0,0.1,315.0,Hyderabad,South,Ankit,Cash
+5135,2023-12-12,9,Ibrahim,106,Mouse,Electronics,1,499.0,499.0,0.1,449.1,Mumbai,West,Vikram,Credit Card
+5069,2023-08-06,4,Diana,106,Mouse,Electronics,1,499.0,499.0,0.0,499.0,Mumbai,West,Vikram,UPI
+5128,2023-01-05,5,Ethan,104,Water Bottle,Accessories,1,350.0,350.0,0.0,350.0,Hyderabad,South,Sneha,UPI
+5114,2023-02-02,8,Hannah,105,Desk Lamp,Electronics,5,899.0,4495.0,0.0,4495.0,Chennai,South,Rohit,
+5048,2023-03-30,3,Charlie,104,Water Bottle,Accessories,1,350.0,350.0,0.05,332.5,Kolkata,East,Ankit,UPI
+5053,2023-12-12,3,Charlie,105,Desk Lamp,Electronics,1,899.0,899.0,0.0,899.0,Kolkata,East,Rohit,UPI
+5028,2023-12-11,6,Fiona,102,Pen,Stationery,1,25.0,25.0,0.0,25.0,Delhi,North,Vikram,Cash
+5054,2023-02-22,4,Diana,106,Mouse,Electronics,2,499.0,998.0,0.05,948.1,Bengaluru,South,Neha,Netbanking
+5108,2023-02-10,3,Charlie,104,Water Bottle,Accessories,2,350.0,700.0,0.0,700.0,Bengaluru,South,Aisha,Credit Card
+5112,2023-11-24,6,Fiona,103,Backpack,Bags,3,1200.0,3600.0,0.0,3600.0,Delhi,North,Ankit,UPI
+5017,2023-11-05,9,Ibrahim,104,Water Bottle,Accessories,1,350.0,350.0,0.1,315.0,Delhi,North,Ankit,Credit Card
+5119,2023-04-09,8,Hannah,101,Notebook,Stationery,5,250.0,1250.0,0.0,1250.0,Chennai,South,Ankit,UPI
+5103,2023-03-22,7,George,103,Backpack,Bags,4,1200.0,4800.0,0.0,4800.0,Bengaluru,South,Aisha,Netbanking
+5058,2023-02-04,5,Ethan,106,Mouse,Electronics,3,499.0,1497.0,0.05,1422.15,Kolkata,East,Neha,Netbanking
+5118,2023-10-20,2,Bob,105,Desk Lamp,Electronics,1,899.0,899.0,0.05,854.05,Delhi,North,Vikram,Credit Card
+5018,2023-09-15,8,Hannah,103,Backpack,Bags,1,1200.0,1200.0,0.1,1080.0,Delhi,North,Vikram,UPI
+5004,2023-03-13,1,Alice,103,Backpack,Bags,1,1200.0,1200.0,0.1,1080.0,Hyderabad,South,Aisha,Cash
+5045,2023-11-25,3,Charlie,101,Notebook,Stationery,1,250.0,250.0,0.1,225.0,Kolkata,East,Sneha,Credit Card
+5059,2023-07-25,2,Bob,101,Notebook,Stationery,1,250.0,250.0,0.0,250.0,Hyderabad,South,Rohit,Credit Card
+5039,2023-09-01,1,Alice,104,Water Bottle,Accessories,6,350.0,2100.0,0.1,1890.0,Bengaluru,South,Vikram,Netbanking
+5036,2023-02-20,10,Jaya,102,Pen,Stationery,6,25.0,150.0,0.0,150.0,Hyderabad,South,Vikram,Credit Card
+5117,2023-08-04,9,Ibrahim,104,Water Bottle,Accessories,4,350.0,1400.0,0.0,1400.0,Delhi,North,Rohit,Credit Card
+5139,2023-12-18,6,Fiona,105,Desk Lamp,Electronics,6,899.0,5394.0,0.0,5394.0,Mumbai,West,Vikram,UPI
+5107,2023-08-19,8,Hannah,105,Desk Lamp,Electronics,3,899.0,2697.0,0.05,2562.15,Kolkata,East,Vikram,Credit Card
+5132,2023-10-10,9,Ibrahim,106,Mouse,Electronics,4,499.0,1996.0,0.05,1896.2,Pune,West,Vikram,Cash
+5126,2023-05-11,6,Fiona,105,Desk Lamp,Electronics,4,899.0,3596.0,0.05,3416.2,Hyderabad,South,Sneha,UPI
+5085,2023-02-22,9,Ibrahim,101,Notebook,Stationery,5,250.0,1250.0,0.0,1250.0,Mumbai,West,Ankit,Netbanking
+5122,2023-08-02,8,Hannah,105,Desk Lamp,Electronics,5,899.0,4495.0,0.05,4270.25,Bengaluru,South,Sneha,Cash
+5095,2023-12-11,3,Charlie,101,Notebook,Stationery,4,250.0,1000.0,0.0,1000.0,Mumbai,West,Neha,UPI
+5011,2023-03-29,7,George,104,Water Bottle,Accessories,1,350.0,350.0,0.0,350.0,Hyderabad,South,Sneha,Netbanking
+5113,2023-09-25,5,Ethan,102,Pen,Stationery,4,25.0,100.0,0.1,90.0,Pune,West,Rohit,Credit Card
+5123,2023-02-04,1,Alice,104,Water Bottle,Accessories,6,350.0,2100.0,0.0,2100.0,Hyderabad,South,,Netbanking
+5012,2023-04-10,9,Ibrahim,102,Pen,Stationery,5,25.0,125.0,0.05,118.75,Pune,West,Sneha,UPI
+5002,2023-09-28,10,Jaya,104,Water Bottle,Accessories,1,350.0,350.0,0.05,332.5,Pune,West,Rohit,Credit Card
+5104,2023-06-12,1,Alice,104,Water Bottle,Accessories,4,350.0,1400.0,0.05,1330.0,Bengaluru,South,Vikram,Credit Card
+5006,2023-01-21,1,Alice,105,Desk Lamp,Electronics,1,899.0,899.0,0.1,809.1,Delhi,North,Aisha,Credit Card
+5127,2023-09-14,5,Ethan,103,Backpack,Bags,6,1200.0,7200.0,0.0,7200.0,Bengaluru,South,Vikram,Credit Card
+5110,2023-05-15,8,Hannah,106,Mouse,Electronics,1,499.0,499.0,0.0,499.0,Delhi,North,Vikram,UPI
+5065,2023-04-16,1,Alice,103,Backpack,Bags,3,1200.0,3600.0,0.0,3600.0,Hyderabad,South,Rohit,Cash
+5055,2023-12-06,10,Jaya,103,Backpack,Bags,5,1200.0,6000.0,0.0,6000.0,Bengaluru,South,Neha,Credit Card
+5144,2023-08-10,8,Hannah,103,Backpack,Bags,6,1200.0,7200.0,0.05,6840.0,Chennai,South,Rohit,UPI
+5138,2023-03-04,4,Diana,101,Notebook,Stationery,1,250.0,250.0,0.05,237.5,Bengaluru,South,Ankit,Cash
+5046,2023-06-16,5,Ethan,104,Water Bottle,Accessories,1,350.0,350.0,0.05,332.5,Chennai,South,Rohit,UPI
+5062,2023-12-26,4,Diana,103,Backpack,Bags,4,1200.0,4800.0,0.05,4560.0,Delhi,North,Rohit,Credit Card
+5074,2023-12-17,10,Jaya,103,Backpack,Bags,1,1200.0,1200.0,0.0,1200.0,Chennai,South,Vikram,Cash
+5116,2023-03-03,2,Bob,103,Backpack,Bags,1,1200.0,1200.0,0.1,1080.0,Bengaluru,South,Aisha,Netbanking
+5093,2023-10-28,5,Ethan,106,Mouse,Electronics,1,499.0,499.0,0.0,499.0,Kolkata,East,Aisha,Netbanking
+5100,2023-05-16,3,Charlie,103,Backpack,Bags,4,1200.0,4800.0,0.0,4800.0,Pune,West,Vikram,Credit Card
+5089,2023-07-07,5,Ethan,106,Mouse,Electronics,4,499.0,1996.0,0.05,1896.2,Kolkata,East,Ankit,UPI
+5010,2023-11-27,3,Charlie,104,Water Bottle,Accessories,2,350.0,700.0,0.05,665.0,Kolkata,East,Aisha,Cash
+5034,2023-07-09,5,Ethan,106,Mouse,Electronics,3,499.0,1497.0,0.05,1422.15,Bengaluru,South,Vikram,Cash
+5032,2023-07-07,5,Ethan,106,Mouse,Electronics,5,499.0,2495.0,0.05,2370.25,Delhi,North,Vikram,Credit Card
+5124,2023-08-15,8,Hannah,103,Backpack,Bags,5,1200.0,6000.0,0.0,6000.0,Pune,West,Rohit,UPI
+5038,2023-02-24,10,Jaya,101,Notebook,Stationery,6,250.0,1500.0,0.0,1500.0,Chennai,South,Vikram,Netbanking
+5083,2023-08-25,8,Hannah,103,Backpack,Bags,5,1200.0,6000.0,0.05,5700.0,Hyderabad,South,Ankit,UPI
+5111,2023-07-20,4,Diana,105,Desk Lamp,Electronics,6,899.0,5394.0,0.0,5394.0,Hyderabad,South,Sneha,Credit Card
+5149,2023-01-29,2,Bob,103,Backpack,Bags,3,1200.0,3600.0,0.05,3420.0,Mumbai,West,Vikram,UPI
+5027,2023-08-24,3,Charlie,104,Water Bottle,Accessories,1,350.0,350.0,0.0,350.0,Hyderabad,South,Ankit,UPI
+5023,2023-06-10,3,Charlie,102,Pen,Stationery,1,25.0,25.0,0.0,25.0,Hyderabad,South,Ankit,Cash
+5067,2023-11-06,1,Alice,105,Desk Lamp,Electronics,5,899.0,4495.0,0.0,4495.0,Pune,West,Aisha,Credit Card
+5009,2023-08-03,2,Bob,106,Mouse,Electronics,4,499.0,1996.0,0.05,1896.2,Hyderabad,South,Rohit,Credit Card
+5130,2023-09-12,10,Jaya,106,Mouse,Electronics,2,499.0,998.0,0.1,898.2,Delhi,North,Sneha,Cash
+5097,2023-01-09,8,Hannah,106,Mouse,Electronics,5,499.0,2495.0,0.05,2370.25,Pune,West,Rohit,Credit Card
+5105,2023-10-16,5,Ethan,103,Backpack,Bags,5,1200.0,6000.0,0.0,6000.0,Pune,West,Vikram,Cash
+5145,2023-08-19,8,Hannah,101,Notebook,Stationery,1,250.0,250.0,0.0,250.0,Kolkata,East,Aisha,Cash
+5087,2023-08-05,2,Bob,101,Notebook,Stationery,2,250.0,500.0,0.05,475.0,Mumbai,West,Rohit,Credit Card
+5148,2023-06-20,4,Diana,103,Backpack,Bags,1,1200.0,1200.0,0.05,1140.0,Mumbai,West,Rohit,Cash
+5109,2023-01-28,8,Hannah,106,Mouse,Electronics,4,499.0,1996.0,0.1,1796.4,Hyderabad,South,Sneha,Cash
+5064,2023-02-23,2,Bob,103,Backpack,Bags,3,1200.0,3600.0,0.0,3600.0,Hyderabad,South,Rohit,Cash
+5015,2023-05-11,8,Hannah,104,Water Bottle,Accessories,1,350.0,350.0,0.0,350.0,Kolkata,East,Ankit,
+5082,2023-07-27,8,Hannah,106,Mouse,Electronics,4,499.0,1996.0,0.0,1996.0,Kolkata,East,Ankit,Netbanking
+5041,2023-05-11,10,Jaya,103,Backpack,Bags,2,1200.0,2400.0,0.0,2400.0,Chennai,South,Vikram,UPI
+5080,2023-10-23,9,Ibrahim,102,Pen,Stationery,1,25.0,25.0,0.05,23.75,Delhi,North,Ankit,UPI
+5052,2023-09-22,8,Hannah,102,Pen,Stationery,1,25.0,25.0,0.0,25.0,Bengaluru,South,Sneha,Cash
+5026,2023-09-10,9,Ibrahim,105,Desk Lamp,Electronics,2,899.0,1798.0,0.0,1798.0,Hyderabad,South,Rohit,Netbanking
+5076,2023-09-28,3,Charlie,101,Notebook,Stationery,5,250.0,1250.0,0.05,1187.5,Hyderabad,South,Aisha,Cash
+5043,2023-05-15,3,Charlie,101,Notebook,Stationery,5,250.0,1250.0,0.1,1125.0,Mumbai,West,Neha,Cash
+5024,2023-11-10,2,Bob,106,Mouse,Electronics,5,499.0,2495.0,0.0,2495.0,Hyderabad,South,Aisha,Cash
+5136,2023-02-11,1,Alice,102,Pen,Stationery,3,25.0,75.0,0.1,67.5,Pune,West,Sneha,Cash
+5121,2023-12-26,2,Bob,106,Mouse,Electronics,2,499.0,998.0,0.0,998.0,Mumbai,West,Ankit,Cash
+5143,2023-04-06,5,Ethan,104,Water Bottle,Accessories,1,350.0,350.0,0.05,332.5,Delhi,North,Neha,Credit Card
+5049,2023-11-12,5,Ethan,105,Desk Lamp,Electronics,1,899.0,899.0,0.1,809.1,Delhi,North,Vikram,UPI
+5021,2023-07-11,5,Ethan,106,Mouse,Electronics,1,499.0,499.0,0.1,449.1,Delhi,North,Neha,Netbanking
+5070,2023-02-13,2,Bob,106,Mouse,Electronics,4,499.0,1996.0,0.05,1896.2,Bengaluru,South,Sneha,Netbanking
+5003,2023-04-17,4,Diana,105,Desk Lamp,Electronics,1,899.0,899.0,0.05,854.05,Hyderabad,South,Ankit,Netbanking
+5142,2023-02-21,3,Charlie,102,Pen,Stationery,3,25.0,75.0,0.1,67.5,Kolkata,East,,Cash
+5030,2023-02-28,4,Diana,106,Mouse,Electronics,5,499.0,2495.0,0.05,2370.25,Hyderabad,South,Vikram,Netbanking
+5147,2023-05-23,7,George,101,Notebook,Stationery,1,250.0,250.0,0.1,225.0,Mumbai,West,Aisha,UPI
+5106,2023-09-18,10,Jaya,101,Notebook,Stationery,4,250.0,1000.0,0.0,1000.0,Chennai,South,Vikram,Credit Card
+5047,2023-10-01,4,Diana,101,Notebook,Stationery,4,250.0,1000.0,0.0,1000.0,Bengaluru,South,Aisha,Credit Card
+5115,2023-02-17,9,Ibrahim,103,Backpack,Bags,5,1200.0,6000.0,0.1,5400.0,Delhi,North,Sneha,UPI
+5013,2023-12-26,9,Ibrahim,104,Water Bottle,Accessories,2,350.0,700.0,0.0,700.0,Mumbai,West,Rohit,Netbanking
+5088,2023-09-09,2,Bob,103,Backpack,Bags,6,1200.0,7200.0,0.05,6840.0,Chennai,South,Ankit,
+5008,2023-05-02,6,Fiona,104,Water Bottle,Accessories,5,350.0,1750.0,0.05,1662.5,Bengaluru,South,Rohit,UPI
+5081,2023-08-01,1,Alice,102,Pen,Stationery,2,25.0,50.0,0.0,50.0,Delhi,North,Aisha,Credit Card
+5060,2023-03-22,7,George,101,Notebook,Stationery,1,250.0,250.0,0.1,225.0,Mumbai,West,Ankit,Netbanking
+5000,2023-04-13,4,Diana,105,Desk Lamp,Electronics,6,899.0,5394.0,0.05,5124.3,Bengaluru,South,Aisha,Cash
+5001,2023-12-15,9,Ibrahim,105,Desk Lamp,Electronics,4,899.0,3596.0,0.1,3236.4,Kolkata,East,Vikram,Netbanking
+5057,2023-09-21,9,Ibrahim,104,Water Bottle,Accessories,1,350.0,350.0,0.0,350.0,Delhi,North,Ankit,
+5022,2023-10-04,3,Charlie,104,Water Bottle,Accessories,1,350.0,350.0,0.1,315.0,Hyderabad,South,Neha,Credit Card
+5061,2023-02-19,10,Jaya,104,Water Bottle,Accessories,2,350.0,700.0,0.0,700.0,Mumbai,West,Vikram,Cash
+5063,2023-01-02,3,Charlie,105,Desk Lamp,Electronics,4,899.0,3596.0,0.0,3596.0,Bengaluru,South,Neha,UPI
+5007,2023-04-13,7,George,105,Desk Lamp,Electronics,6,899.0,5394.0,0.0,5394.0,Delhi,North,Aisha,Cash
+5086,2023-10-07,9,Ibrahim,104,Water Bottle,Accessories,1,350.0,350.0,0.05,332.5,Delhi,North,Neha,Cash
+5096,2023-11-23,8,Hannah,102,Pen,Stationery,2,25.0,50.0,0.0,50.0,Hyderabad,South,Neha,Credit Card
+5068,2023-07-10,10,Jaya,102,Pen,Stationery,1,25.0,25.0,0.0,25.0,Chennai,South,Ankit,Credit Card
+5050,2023-01-14,9,Ibrahim,105,Desk Lamp,Electronics,3,899.0,2697.0,0.0,2697.0,Mumbai,West,Ankit,UPI
+5101,2023-03-04,8,Hannah,106,Mouse,Electronics,6,499.0,2994.0,0.05,2844.3,Chennai,South,Ankit,Credit Card
+5020,2023-10-21,1,Alice,105,Desk Lamp,Electronics,2,899.0,1798.0,0.0,1798.0,Bengaluru,South,Vikram,UPI
+5025,2023-01-22,1,Alice,101,Notebook,Stationery,1,250.0,250.0,0.0,250.0,Hyderabad,South,Neha,Cash
+5134,2023-01-15,1,Alice,105,Desk Lamp,Electronics,1,899.0,899.0,0.0,899.0,Mumbai,West,Vikram,UPI
+5071,2023-06-11,9,Ibrahim,101,Notebook,Stationery,6,250.0,1500.0,0.05,1425.0,Hyderabad,South,Neha,Credit Card
+5129,2023-08-06,5,Ethan,105,Desk Lamp,Electronics,4,899.0,3596.0,0.1,3236.4,Pune,West,Rohit,Cash
+5079,2023-07-09,1,Alice,105,Desk Lamp,Electronics,1,899.0,899.0,0.1,809.1,Mumbai,West,Ankit,Cash
+5133,2023-07-26,7,George,105,Desk Lamp,Electronics,1,899.0,899.0,0.0,899.0,Mumbai,West,Neha,Cash
+5137,2023-06-28,1,Alice,103,Backpack,Bags,3,1200.0,3600.0,0.1,3240.0,Bengaluru,South,Sneha,Credit Card
+5072,2023-07-21,7,George,106,Mouse,Electronics,6,499.0,2994.0,0.1,2694.6,Mumbai,West,Ankit,Cash
+5140,2023-08-19,1,Alice,106,Mouse,Electronics,1,499.0,499.0,0.0,499.0,Bengaluru,South,Sneha,Credit Card
+5037,2023-12-30,10,Jaya,102,Pen,Stationery,4,25.0,100.0,0.0,100.0,Kolkata,East,Sneha,Netbanking
